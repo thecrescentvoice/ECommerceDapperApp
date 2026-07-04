@@ -1,7 +1,8 @@
 using Dapper;
+using ECommerceDapperApp.Data;
 using ECommerceDapperApp.Models;
-
-namespace ECommerceDapperApp.Data.Repository;
+using System.Collections.Generic;
+using System.Threading.Tasks;
 
 public interface IUserRepository
 {
@@ -13,11 +14,7 @@ public interface IUserRepository
 public class UserRepository : IUserRepository
 {
     private readonly DbConnectionFactory _dbFactory;
-    
-    public UserRepository(DbConnectionFactory dbFactory)
-    {
-        _dbFactory = dbFactory;
-    }
+    public UserRepository(DbConnectionFactory dbFactory) => _dbFactory = dbFactory;
 
     public async Task<int> CreateUserAsync(User user)
     {

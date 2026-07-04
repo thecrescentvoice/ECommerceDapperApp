@@ -1,5 +1,5 @@
 using System.Text.RegularExpressions;
-using ECommerceDapperApp.Data.Repository;
+using ECommerceDapperApp.Data;
 using ECommerceDapperApp.Models;
 using ECommerceDapperApp.Services.Dtos;
 
